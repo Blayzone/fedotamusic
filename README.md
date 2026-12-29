@@ -7,12 +7,12 @@
 Слушай музыку, собирай плейлисты и открывай новые треки в одном приложении.
 
 ![Windows](https://img.shields.io/badge/Windows-x64-1677C8?style=flat-square&logo=windows&logoColor=white)
-![Release](https://img.shields.io/github/v/release/fedotovegor976-hue/fedotamusic?style=flat-square&color=2ea44f)
-![Downloads](https://img.shields.io/github/downloads/fedotovegor976-hue/fedotamusic/total?style=flat-square&color=8250df)
+![Release](https://img.shields.io/github/v/release/Blayzone/fedotamusic?style=flat-square&color=2ea44f)
+![Downloads](https://img.shields.io/github/downloads/Blayzone/fedotamusic/total?style=flat-square&color=8250df)
 
-**[Скачать последнюю версию](https://github.com/fedotovegor976-hue/fedotamusic/releases/latest/download/fedotamusic-windows.rar)**
+**[Скачать последнюю версию](https://github.com/Blayzone/fedotamusic/releases/latest/download/fedotamusic-windows.rar)**
 
-[Все релизы](https://github.com/fedotovegor976-hue/fedotamusic/releases) · [Сообщить об ошибке](https://github.com/fedotovegor976-hue/fedotamusic/issues)
+[Все релизы](https://github.com/Blayzone/fedotamusic/releases) · [Сообщить об ошибке](https://github.com/Blayzone/fedotamusic/issues)
 
 </div>
 
@@ -32,7 +32,7 @@
 
 ## Установка
 
-1. Скачай `fedotamusic-windows.rar` из [последнего релиза](https://github.com/fedotovegor976-hue/fedotamusic/releases/latest).
+1. Скачай `fedotamusic-windows.rar` из [последнего релиза](https://github.com/Blayzone/fedotamusic/releases/latest).
 2. Распакуй архив в удобную папку.
 3. Запусти `fedotamusic.exe`.
 
@@ -56,7 +56,7 @@
 
 ## Обратная связь
 
-Нашёл ошибку или хочешь предложить идею? Открой [Issues](https://github.com/fedotovegor976-hue/fedotamusic/issues) и опиши её.
+Нашёл ошибку или хочешь предложить идею? Открой [Issues](https://github.com/Blayzone/fedotamusic/issues) и опиши её.
 
 ---
 
